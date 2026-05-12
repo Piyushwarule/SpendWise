@@ -1,0 +1,551 @@
+{
+    "v": 6,
+    "name": "SpendWise",
+    "folders": [
+      {
+        "v": 6,
+        "name": "Auth",
+        "folders": [],
+        "requests": [
+          {
+            "v": "11",
+            "endpoint": "http://localhost:4600/api/auth/login",
+            "name": "Login",
+            "params": [],
+            "headers": [],
+            "method": "POST",
+            "auth": {
+              "authType": "inherit",
+              "authActive": true
+            },
+            "preRequestScript": "",
+            "testScript": "",
+            "body": {
+              "contentType": "application/json",
+              "body": "{\n  \"username\": \"jayesh\",\n  \"password\": \"jayesh\"\n}"
+            },
+            "requestVariables": [],
+            "responses": {}
+          },
+          {
+            "v": "11",
+            "endpoint": "http://localhost:4600/api/auth/register",
+            "name": "Register",
+            "params": [],
+            "headers": [],
+            "method": "POST",
+            "auth": {
+              "authType": "inherit",
+              "authActive": true
+            },
+            "preRequestScript": "",
+            "testScript": "",
+            "body": {
+              "contentType": "application/json",
+              "body": "{\n  \"username\": \"jayesh\",\n  \"password\": \"jayesh\"\n}"
+            },
+            "requestVariables": [],
+            "responses": {}
+          }
+        ],
+        "auth": {
+          "authType": "inherit",
+          "authActive": true
+        },
+        "headers": [],
+        "_ref_id": "coll_ma53yxqj_265f9df4-df40-40ed-b91a-312886e2f21a"
+      },
+      {
+        "v": 6,
+        "name": "Categories",
+        "folders": [],
+        "requests": [
+          {
+            "v": "11",
+            "endpoint": "http://localhost:4600/api/categories",
+            "name": "Get All Categories",
+            "params": [],
+            "headers": [],
+            "method": "GET",
+            "auth": {
+              "authType": "inherit",
+              "authActive": true
+            },
+            "preRequestScript": "",
+            "testScript": "",
+            "body": {
+              "contentType": null,
+              "body": null
+            },
+            "requestVariables": [],
+            "responses": {}
+          },
+          {
+            "v": "11",
+            "endpoint": "http://localhost:4600/api/categories",
+            "name": "Create New Category",
+            "params": [],
+            "headers": [],
+            "method": "POST",
+            "auth": {
+              "authType": "inherit",
+              "authActive": true
+            },
+            "preRequestScript": "",
+            "testScript": "",
+            "body": {
+              "contentType": "application/json",
+              "body": "{\n  \"name\": \"Transportation\",\n  \"description\": \"Transportation expenses\"\n}\n"
+            },
+            "requestVariables": [],
+            "responses": {}
+          },
+          {
+            "v": "11",
+            "endpoint": "http://localhost:4600/api/categories/<category_id>",
+            "name": "Get Category by ID",
+            "params": [],
+            "headers": [],
+            "method": "GET",
+            "auth": {
+              "authType": "inherit",
+              "authActive": true
+            },
+            "preRequestScript": "",
+            "testScript": "",
+            "body": {
+              "contentType": null,
+              "body": null
+            },
+            "requestVariables": [],
+            "responses": {}
+          },
+          {
+            "v": "11",
+            "endpoint": "http://localhost:4600/api/categories/<category_id>",
+            "name": "Update Category by ID",
+            "params": [],
+            "headers": [],
+            "method": "PUT",
+            "auth": {
+              "authType": "inherit",
+              "authActive": true
+            },
+            "preRequestScript": "",
+            "testScript": "",
+            "body": {
+              "contentType": "application/json",
+              "body": "{\n  \"name\": \"Transportation Updated\",\n  \"description\": \"Transportation expenses updated\"\n}"
+            },
+            "requestVariables": [],
+            "responses": {}
+          },
+          {
+            "v": "11",
+            "endpoint": "http://localhost:4600/api/categories/<category_id>",
+            "name": "Delete Category by ID",
+            "params": [],
+            "headers": [],
+            "method": "DELETE",
+            "auth": {
+              "authType": "inherit",
+              "authActive": true
+            },
+            "preRequestScript": "",
+            "testScript": "",
+            "body": {
+              "contentType": null,
+              "body": null
+            },
+            "requestVariables": [],
+            "responses": {}
+          }
+        ],
+        "auth": {
+          "authType": "inherit",
+          "authActive": true
+        },
+        "headers": [],
+        "_ref_id": "coll_ma548ri8_0994b921-4b78-4c1c-975f-13c02f82d4b5"
+      },
+      {
+        "v": 6,
+        "name": "Earnings",
+        "folders": [],
+        "requests": [
+          {
+            "v": "11",
+            "endpoint": "http://localhost:4600/api/earnings/",
+            "name": "Get all earnings",
+            "params": [],
+            "headers": [],
+            "method": "GET",
+            "auth": {
+              "authType": "inherit",
+              "authActive": true
+            },
+            "preRequestScript": "",
+            "testScript": "",
+            "body": {
+              "contentType": null,
+              "body": null
+            },
+            "requestVariables": [],
+            "responses": {}
+          },
+          {
+            "v": "11",
+            "endpoint": "http://localhost:4600/api/earnings",
+            "name": "Create a new earning",
+            "params": [],
+            "headers": [],
+            "method": "POST",
+            "auth": {
+              "authType": "inherit",
+              "authActive": true
+            },
+            "preRequestScript": "",
+            "testScript": "",
+            "body": {
+              "contentType": "application/json",
+              "body": "{\n  \"amount\": 3500,\n  \"month\": \"2025-05\"\n}\n"
+            },
+            "requestVariables": [],
+            "responses": {}
+          },
+          {
+            "v": "11",
+            "endpoint": "http://localhost:4600/api/earnings/<earning_id>",
+            "name": "Get earning by ID",
+            "params": [],
+            "headers": [],
+            "method": "GET",
+            "auth": {
+              "authType": "inherit",
+              "authActive": true
+            },
+            "preRequestScript": "",
+            "testScript": "",
+            "body": {
+              "contentType": null,
+              "body": null
+            },
+            "requestVariables": [],
+            "responses": {}
+          },
+          {
+            "v": "11",
+            "endpoint": "http://localhost:4600/api/earnings/<earning_id>",
+            "name": "Update an earning",
+            "params": [],
+            "headers": [],
+            "method": "PUT",
+            "auth": {
+              "authType": "inherit",
+              "authActive": true
+            },
+            "preRequestScript": "",
+            "testScript": "",
+            "body": {
+              "contentType": "application/json",
+              "body": "{\n  \"amount\": 4000,\n  \"month\": \"2025-05\"\n}"
+            },
+            "requestVariables": [],
+            "responses": {}
+          },
+          {
+            "v": "11",
+            "endpoint": "http://localhost:4600/api/earnings/<earning_id>",
+            "name": "Delete an earning",
+            "params": [],
+            "headers": [],
+            "method": "DELETE",
+            "auth": {
+              "authType": "inherit",
+              "authActive": true
+            },
+            "preRequestScript": "",
+            "testScript": "",
+            "body": {
+              "contentType": null,
+              "body": null
+            },
+            "requestVariables": [],
+            "responses": {}
+          }
+        ],
+        "auth": {
+          "authType": "inherit",
+          "authActive": true
+        },
+        "headers": [],
+        "_ref_id": "coll_ma5491v1_62b946c6-7054-4ded-82b9-cfbc9cb8c7df"
+      },
+      {
+        "v": 6,
+        "name": "Budgets",
+        "folders": [],
+        "requests": [
+          {
+            "v": "11",
+            "endpoint": "http://localhost:4600/api/budgets",
+            "name": "Get all budgets",
+            "params": [],
+            "headers": [],
+            "method": "GET",
+            "auth": {
+              "authType": "inherit",
+              "authActive": true
+            },
+            "preRequestScript": "",
+            "testScript": "",
+            "body": {
+              "contentType": null,
+              "body": null
+            },
+            "requestVariables": [],
+            "responses": {}
+          },
+          {
+            "v": "11",
+            "endpoint": "http://localhost:4600/api/budgets",
+            "name": "Create a new budget",
+            "params": [],
+            "headers": [],
+            "method": "POST",
+            "auth": {
+              "authType": "inherit",
+              "authActive": true
+            },
+            "preRequestScript": "",
+            "testScript": "",
+            "body": {
+              "contentType": "application/json",
+              "body": "{\n  \"title\": \"Transporation Budget\",\n  \"amount\": 500,\n  \"startDate\": \"2025-05-01\",\n  \"endDate\": \"2025-05-31\",\n  \"month\": \"2025-05\",\n  \"category\": \"<category_id_here>\"\n}"
+            },
+            "requestVariables": [],
+            "responses": {}
+          },
+          {
+            "v": "11",
+            "endpoint": "http://localhost:4600/api/budgets/<budget_id>",
+            "name": "Get budget by ID",
+            "params": [],
+            "headers": [],
+            "method": "GET",
+            "auth": {
+              "authType": "inherit",
+              "authActive": true
+            },
+            "preRequestScript": "",
+            "testScript": "",
+            "body": {
+              "contentType": null,
+              "body": null
+            },
+            "requestVariables": [],
+            "responses": {}
+          },
+          {
+            "v": "11",
+            "endpoint": "http://localhost:4600/api/budgets/<budget_id>",
+            "name": "Update a budget",
+            "params": [],
+            "headers": [],
+            "method": "PUT",
+            "auth": {
+              "authType": "inherit",
+              "authActive": true
+            },
+            "preRequestScript": "",
+            "testScript": "",
+            "body": {
+              "contentType": "application/json",
+              "body": "{\n  \"title\": \"Transportation Budget Updated\",\n  \"amount\": 750,\n  \"startDate\": \"2025-05-01\",\n  \"endDate\": \"2025-05-31\",\n  \"month\": \"2025-05\",\n  \"category\": \"<category_id_here>\"\n}"
+            },
+            "requestVariables": [],
+            "responses": {}
+          },
+          {
+            "v": "11",
+            "endpoint": "http://localhost:4600/api/budgets/<budget_id>",
+            "name": "Delete a budget",
+            "params": [],
+            "headers": [],
+            "method": "DELETE",
+            "auth": {
+              "authType": "inherit",
+              "authActive": true
+            },
+            "preRequestScript": "",
+            "testScript": "",
+            "body": {
+              "contentType": null,
+              "body": null
+            },
+            "requestVariables": [],
+            "responses": {}
+          }
+        ],
+        "auth": {
+          "authType": "inherit",
+          "authActive": true
+        },
+        "headers": [],
+        "_ref_id": "coll_ma549crb_a7afda4a-4551-46e5-afc8-64b1f7741c32"
+      },
+      {
+        "v": 6,
+        "name": "Expenses",
+        "folders": [],
+        "requests": [
+          {
+            "v": "11",
+            "endpoint": "http://localhost:4600/api/expenses",
+            "name": "Get all expenses",
+            "params": [],
+            "headers": [],
+            "method": "GET",
+            "auth": {
+              "authType": "inherit",
+              "authActive": true
+            },
+            "preRequestScript": "",
+            "testScript": "",
+            "body": {
+              "contentType": null,
+              "body": null
+            },
+            "requestVariables": [],
+            "responses": {}
+          },
+          {
+            "v": "11",
+            "endpoint": "http://localhost:4600/api/expenses",
+            "name": "Create a new expense",
+            "params": [],
+            "headers": [],
+            "method": "POST",
+            "auth": {
+              "authType": "inherit",
+              "authActive": true
+            },
+            "preRequestScript": "",
+            "testScript": "",
+            "body": {
+              "contentType": "application/json",
+              "body": "{\n  \"title\": \"transportation\",\n  \"amount\": 130,\n  \"date\": \"2025-05-03\",\n  \"notes\": \"Car fuel\",\n  \"month\": \"2025-05\",\n  \"category\": \"<category_id_here>\"\n}"
+            },
+            "requestVariables": [],
+            "responses": {}
+          },
+          {
+            "v": "11",
+            "endpoint": "http://localhost:4600/api/expenses/<expense_id",
+            "name": "Get expense by ID",
+            "params": [],
+            "headers": [],
+            "method": "GET",
+            "auth": {
+              "authType": "inherit",
+              "authActive": true
+            },
+            "preRequestScript": "",
+            "testScript": "",
+            "body": {
+              "contentType": null,
+              "body": null
+            },
+            "requestVariables": [],
+            "responses": {}
+          },
+          {
+            "v": "11",
+            "endpoint": "http://localhost:4600/api/expenses/<expense_id>",
+            "name": "Update an expense",
+            "params": [],
+            "headers": [],
+            "method": "PUT",
+            "auth": {
+              "authType": "inherit",
+              "authActive": true
+            },
+            "preRequestScript": "",
+            "testScript": "",
+            "body": {
+              "contentType": "application/json",
+              "body": "{\n  \"title\": \"transportation updated\",\n  \"amount\": 100,\n  \"date\": \"2025-05-03\",\n  \"notes\": \"Car fuel\",\n  \"month\": \"2025-05\",\n  \"category\": \"<category_id_here>\"\n}"
+            },
+            "requestVariables": [],
+            "responses": {}
+          },
+          {
+            "v": "11",
+            "endpoint": "http://localhost:4600/api/expenses/<expense_id>",
+            "name": "Delete an expense",
+            "params": [],
+            "headers": [],
+            "method": "DELETE",
+            "auth": {
+              "authType": "inherit",
+              "authActive": true
+            },
+            "preRequestScript": "",
+            "testScript": "",
+            "body": {
+              "contentType": null,
+              "body": null
+            },
+            "requestVariables": [],
+            "responses": {}
+          }
+        ],
+        "auth": {
+          "authType": "inherit",
+          "authActive": true
+        },
+        "headers": [],
+        "_ref_id": "coll_ma549l6y_d16c225a-185f-41ca-bd3d-0de0cc48c960"
+      },
+      {
+        "v": 6,
+        "name": "Summary",
+        "folders": [],
+        "requests": [
+          {
+            "v": "11",
+            "endpoint": "http://localhost:4600/api/summary?month=2025-05",
+            "name": "Get monthly summary",
+            "params": [],
+            "headers": [],
+            "method": "GET",
+            "auth": {
+              "authType": "inherit",
+              "authActive": true
+            },
+            "preRequestScript": "",
+            "testScript": "",
+            "body": {
+              "contentType": null,
+              "body": null
+            },
+            "requestVariables": [],
+            "responses": {}
+          }
+        ],
+        "auth": {
+          "authType": "inherit",
+          "authActive": true
+        },
+        "headers": [],
+        "_ref_id": "coll_ma54o2ng_f97280db-fed9-4dca-b9da-825be30fc7be"
+      }
+    ],
+    "requests": [],
+    "headers": [],
+    "auth": {
+      "authType": "none",
+      "authActive": true
+    },
+    "_ref_id": "coll_ma53ybmj_4108a53a-8ab3-4d9e-92ea-d852940f9ad8"
+  }
